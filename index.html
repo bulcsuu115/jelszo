@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Lehetetlen Jelszó Játék</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-gradient"></div>
+
+    <div class="container">
+        <header class="game-header">
+            <h1 class="game-title">A Lehetetlen Jelszó</h1>
+        </header>
+
+        <div class="password-container">
+            <div class="password-box">
+                <label for="password-input" class="password-label">A te jelszavad:</label>
+                <textarea id="password-input" class="password-input" placeholder="Kezdd el írni..." spellcheck="false"
+                    autocomplete="off" rows="3"></textarea>
+                <div class="password-length">
+                    Hossz: <span id="password-length">0</span> karakter
+                </div>
+            </div>
+        </div>
+
+        <div class="rules-container">
+            <div class="rules-header">
+                <h2>Szabályok</h2>
+                <div class="progress-info">
+                    <span id="rules-completed">0</span> / <span id="rules-total">0</span> teljesítve
+                </div>
+            </div>
+            <div id="rules-list" class="rules-list"></div>
+        </div>
+
+        <div id="victory-screen" class="victory-screen hidden">
+            <div class="victory-content">
+                <h2 class="victory-title">Nyertél!</h2>
+                <p class="victory-text">Sikeresen teljesítetted az összes szabályt!</p>
+                <p class="victory-password">A jelszavad:</p>
+                <div id="final-password" class="final-password"></div>
+                <button id="restart-btn" class="restart-btn">Új játék</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
